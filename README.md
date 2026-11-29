@@ -1,11 +1,15 @@
 
 # Nudle LMS - Interactive Learning Management System
 
-Nudle LMS is a full-stack Learning Management System designed to provide an interactive learning experience through computer hardware troubleshooting simulations.
+Nudle LMS is a full-stack Learning Management System designed to provide an interactive learning environment through computer hardware troubleshooting simulations.
 
-The platform supports two user roles: **Administrator** and **Learner**. It provides learner management, learning activities, interactive simulations, automated scoring, and learner progress tracking.
+The platform supports two user roles:
 
-The application was developed using **React, FastAPI, SQLAlchemy, and MySQL**.
+- Administrators: Manage learners, create and manage learning activities, and monitor learner progress.
+
+- Learners: Access learning activities, complete interactive hardware troubleshooting simulations, receive automated scores, and track their learning progress.
+
+The platform combines interactive simulations with automated assessment to provide learners with a practical way to develop and evaluate their computer hardware troubleshooting skills.
 
 ## Features
 
