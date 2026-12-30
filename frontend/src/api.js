@@ -1,6 +1,6 @@
 
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "/api";
 
 export async function apiRequest(endpoint, options = {}) {
     const token = sessionStorage.getItem("access_token");
